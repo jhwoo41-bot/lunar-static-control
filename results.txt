@@ -1,0 +1,23 @@
+capacitance of isolated object: 111 pF
+
+== time to shed 100 V
+sunlit            2.5 ms
+deep shadow       111 s
+shadow + 1 uA emitter 11 ms
+
+== continuous activity in shadow, 1 nA charging, no control
+  100 V after   0.2 min, stored energy      0.6 uJ
+ 1000 V after   2.1 min, stored energy     55.6 uJ
+ 5000 V after  10.3 min, stored energy   1390.8 uJ
+emitter margin at 1 uA: 1000x the assumed charging current
+
+== grounding rod, 1 m long, 1 cm radius
+sigma 1e-13 S/m: R 7.9e+12 ohm, voltage at 1 nA 7.9e+03 V, relaxation 0.074 h
+sigma 1e-15 S/m: R 7.9e+14 ohm, voltage at 1 nA 7.9e+05 V, relaxation 7.4 h
+sigma 1e-17 S/m: R 7.9e+16 ohm, voltage at 1 nA 7.9e+07 V, relaxation 7.4e+02 h
+
+== dust shield
+1-phase: field 1 MV/m, smallest grain diameter 13.3 um (adhesion x3: 40 um), power 0.1 W/m2
+2-phase: field 2 MV/m, smallest grain diameter 6.6 um (adhesion x3: 20 um), power 0.4 W/m2
+
+all checks passed
